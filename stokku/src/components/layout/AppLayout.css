@@ -1,0 +1,23 @@
+.app-layout {
+    min-height: 100vh;
+}
+
+.main-content {
+    margin-left: var(--sidebar-width);
+    margin-top: var(--topbar-height);
+    padding: var(--space-lg);
+    min-height: calc(100vh - var(--topbar-height));
+    transition: margin-left 0.25s ease;
+}
+
+.sidebar-collapsed .main-content {
+    margin-left: var(--sidebar-collapsed-width);
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        margin-left: 0 !important;
+        padding: var(--space-md);
+        padding-bottom: calc(var(--bottomnav-height) + var(--space-lg));
+    }
+}

@@ -1,0 +1,115 @@
+.settings-page {
+    max-width: 700px;
+}
+
+.settings-section {
+    margin-bottom: var(--space-md);
+}
+
+.settings-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.settings-form .btn {
+    align-self: flex-start;
+}
+
+/* Theme Toggle */
+.theme-toggle-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.setting-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.setting-desc {
+    font-size: 0.8rem;
+    color: var(--text-tertiary);
+}
+
+.toggle-switch {
+    width: 52px;
+    height: 28px;
+    border-radius: 14px;
+    background: var(--bg-tertiary);
+    position: relative;
+    transition: background var(--transition-fast);
+    padding: 3px;
+}
+
+.toggle-switch.active {
+    background: var(--accent-emerald);
+}
+
+.toggle-knob {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #fff;
+    transition: transform var(--transition-fast);
+    box-shadow: var(--shadow-sm);
+}
+
+.toggle-switch.active .toggle-knob {
+    transform: translateX(24px);
+}
+
+/* Categories */
+.category-add {
+    display: flex;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-md);
+}
+
+.category-add .input {
+    flex: 1;
+}
+
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+}
+
+.category-tag {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    background: var(--bg-tertiary);
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.category-tag .btn-icon {
+    color: var(--text-tertiary);
+}
+
+.category-tag .btn-icon:hover {
+    color: var(--accent-rose);
+}
+
+/* Data Actions */
+.data-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+}
+
+.import-btn {
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .data-actions {
+        flex-direction: column;
+    }
+}
